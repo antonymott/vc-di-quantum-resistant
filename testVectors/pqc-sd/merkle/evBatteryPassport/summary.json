@@ -1,0 +1,54 @@
+[
+  {
+    "key": "sqisign1-sd-2024/shuffled-label-map",
+    "member": 0,
+    "group": "battery:secondLife",
+    "mandatoryCount": 58,
+    "treeSize": 52,
+    "padding": 0,
+    "revealed": 3,
+    "subtreeProofHashes": 13,
+    "baseBytes": 692,
+    "derivedBytes": 823,
+    "signatureBytes": 200
+  },
+  {
+    "key": "sqisign1-sd-2024/shuffled-label-map",
+    "member": 1,
+    "group": "battery:secondLife",
+    "mandatoryCount": 58,
+    "treeSize": 52,
+    "padding": 0,
+    "revealed": 3,
+    "subtreeProofHashes": 11,
+    "baseBytes": 692,
+    "derivedBytes": 755,
+    "signatureBytes": 200
+  },
+  {
+    "key": "falcon512-sd-2024/shuffled-label-map",
+    "member": 0,
+    "group": "battery:secondLife",
+    "mandatoryCount": 58,
+    "treeSize": 52,
+    "padding": 0,
+    "revealed": 3,
+    "subtreeProofHashes": 11,
+    "baseBytes": 1159,
+    "derivedBytes": 1222,
+    "signatureBytes": 666
+  },
+  {
+    "key": "falcon512-sd-2024/shuffled-label-map",
+    "member": 1,
+    "group": "battery:secondLife",
+    "mandatoryCount": 58,
+    "treeSize": 52,
+    "padding": 0,
+    "revealed": 3,
+    "subtreeProofHashes": 11,
+    "baseBytes": 1159,
+    "derivedBytes": 1222,
+    "signatureBytes": 666
+  }
+]

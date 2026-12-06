@@ -1,0 +1,460 @@
+[
+  {
+    "id": "https://passport.example.org/passports/RK-EV-2027-00018429",
+    "type": "bp:BatteryPassport",
+    "@context": [
+      {
+        "bp": "https://example.org/vocab/battery-passport#",
+        "xsd": "http://www.w3.org/2001/XMLSchema#",
+        "id": "@id",
+        "type": "@type",
+        "issuer": "bp:issuer",
+        "issuedAt": {
+          "@id": "bp:issuedAt",
+          "@type": "xsd:dateTime"
+        },
+        "battery": "bp:battery",
+        "batteryId": "bp:batteryId",
+        "model": "bp:model",
+        "manufacturer": "bp:manufacturer",
+        "manufacturedAt": {
+          "@id": "bp:manufacturedAt",
+          "@type": "xsd:date"
+        },
+        "manufacturedIn": "bp:manufacturedIn",
+        "batteryCategory": "bp:batteryCategory",
+        "chemistry": "bp:chemistry",
+        "nominalEnergyKWh": {
+          "@id": "bp:nominalEnergyKWh",
+          "@type": "xsd:decimal"
+        },
+        "nominalVoltage": {
+          "@id": "bp:nominalVoltage",
+          "@type": "xsd:decimal"
+        },
+        "massKg": {
+          "@id": "bp:massKg",
+          "@type": "xsd:decimal"
+        },
+        "carbonFootprint": "bp:carbonFootprint",
+        "carbonFootprintKgCO2ePerKWh": {
+          "@id": "bp:carbonFootprintKgCO2ePerKWh",
+          "@type": "xsd:decimal"
+        },
+        "calculationMethod": "bp:calculationMethod",
+        "verification": "bp:verification",
+        "verifiedBy": "bp:verifiedBy",
+        "materials": "bp:materials",
+        "cobaltShare": {
+          "@id": "bp:cobaltShare",
+          "@type": "xsd:decimal"
+        },
+        "nickelShare": {
+          "@id": "bp:nickelShare",
+          "@type": "xsd:decimal"
+        },
+        "lithiumShare": {
+          "@id": "bp:lithiumShare",
+          "@type": "xsd:decimal"
+        },
+        "recycledContent": "bp:recycledContent",
+        "recycledCobaltPercent": {
+          "@id": "bp:recycledCobaltPercent",
+          "@type": "xsd:decimal"
+        },
+        "recycledNickelPercent": {
+          "@id": "bp:recycledNickelPercent",
+          "@type": "xsd:decimal"
+        },
+        "performance": "bp:performance",
+        "stateOfHealthPercent": {
+          "@id": "bp:stateOfHealthPercent",
+          "@type": "xsd:decimal"
+        },
+        "availableEnergyKWh": {
+          "@id": "bp:availableEnergyKWh",
+          "@type": "xsd:decimal"
+        },
+        "cycleCount": {
+          "@id": "bp:cycleCount",
+          "@type": "xsd:integer"
+        },
+        "measurementDate": {
+          "@id": "bp:measurementDate",
+          "@type": "xsd:date"
+        },
+        "measurementMethod": "bp:measurementMethod",
+        "supplyChain": "bp:supplyChain",
+        "criticalRawMaterialOrigin": "bp:criticalRawMaterialOrigin",
+        "dueDiligenceStatement": "bp:dueDiligenceStatement",
+        "repairAndRecycling": "bp:repairAndRecycling",
+        "repairabilityScore": {
+          "@id": "bp:repairabilityScore",
+          "@type": "xsd:decimal"
+        },
+        "disassemblyInstructions": "bp:disassemblyInstructions",
+        "recyclingInstructions": "bp:recyclingInstructions",
+        "evidence": "bp:evidence",
+        "evidenceType": "bp:evidenceType",
+        "evidenceUri": {
+          "@id": "bp:evidenceUri",
+          "@type": "@id"
+        },
+        "evidenceHash": "bp:evidenceHash",
+        "accessTier": "bp:accessTier",
+        "linkability": "bp:linkability",
+        "claimStatus": "bp:claimStatus",
+        "validFrom": {
+          "@id": "bp:validFrom",
+          "@type": "xsd:date"
+        },
+        "lastUpdated": {
+          "@id": "bp:lastUpdated",
+          "@type": "xsd:dateTime"
+        },
+        "selfIgnitesOnPuncture": {
+          "@id": "bp:selfIgnitesOnPuncture",
+          "@type": "xsd:boolean"
+        },
+        "name": "bp:name",
+        "legalIdentifier": "bp:legalIdentifier",
+        "dynamicData": "bp:dynamicData",
+        "sensitiveSupplierAttestation": "bp:sensitiveSupplierAttestation",
+        "statement": "bp:statement",
+        "lithium": "bp:lithium",
+        "nickel": "bp:nickel",
+        "cobalt": "bp:cobalt",
+        "status": "bp:status",
+        "scheme": "bp:scheme",
+        "statementUri": {
+          "@id": "bp:statementUri",
+          "@type": "@id"
+        },
+        "complianceTestReport": "bp:complianceTestReport",
+        "testStandard": "bp:testStandard",
+        "testResult": "bp:testResult",
+        "testedBy": {
+          "@id": "bp:testedBy",
+          "@type": "@id"
+        },
+        "reportDate": {
+          "@id": "bp:reportDate",
+          "@type": "xsd:date"
+        }
+      },
+      "https://w3id.org/security/data-integrity/v2"
+    ],
+    "issuer": {
+      "id": "did:key:uriTuLwWFBP30QGUZhhXsBSBWspERfapNvQ1QsHetEqe_7sOe4Lb4welJA6vg8enZKkuzd1jZS3V9abZyruw4PrRxWLi76yLVHuxtEdidQN0HgNEkBw",
+      "type": "bp:BatteryManufacturer",
+      "name": "Northstar Energy Systems GmbH",
+      "legalIdentifier": "DE-EXAMPLE-123456"
+    },
+    "issuedAt": "2027-02-18T09:00:00Z",
+    "battery": {
+      "id": "https://passport.example.org/batteries/RK-EV-2027-00018429",
+      "type": "bp:ElectricVehicleBattery",
+      "selfIgnitesOnPuncture": true,
+      "batteryId": "RK-EV-2027-00018429",
+      "model": "NS-82-NMC-01",
+      "manufacturer": "Northstar Energy Systems GmbH",
+      "manufacturedAt": "2027-01-22",
+      "manufacturedIn": "DE",
+      "batteryCategory": "electric-vehicle-battery",
+      "chemistry": "lithium-ion-NMC",
+      "nominalEnergyKWh": 82,
+      "nominalVoltage": 400,
+      "massKg": 512.5,
+      "carbonFootprint": {
+        "accessTier": "public",
+        "linkability": "linkable",
+        "claimStatus": "verified",
+        "carbonFootprintKgCO2ePerKWh": 61.8,
+        "calculationMethod": "Product-carbon-footprint-calculation-method-v1.2",
+        "verification": "third-party-verified",
+        "verifiedBy": "https://verifier.example.org/certificates/NS-82-2027-0441",
+        "validFrom": "2027-01-30"
+      },
+      "recycledContent": {
+        "accessTier": "public",
+        "linkability": "linkable",
+        "claimStatus": "verified",
+        "recycledCobaltPercent": 18,
+        "recycledNickelPercent": 12,
+        "evidence": {
+          "evidenceType": "chain-of-custody-certificate",
+          "evidenceUri": "https://evidence.example.org/certificates/COC-2027-8831",
+          "evidenceHash": "sha256:4a0ca96e9b0b6d8e2b8a1f7e4f0c9c6a7cf8d2d1b6a0b88e1423456789abcdef"
+        }
+      },
+      "supplyChain": {
+        "accessTier": "public",
+        "linkability": "linkable",
+        "claimStatus": "partially-verified",
+        "criticalRawMaterialOrigin": {
+          "lithium": "Australia",
+          "nickel": "Indonesia",
+          "cobalt": "Finland"
+        },
+        "dueDiligenceStatement": {
+          "status": "completed",
+          "scheme": "OECD-aligned-due-diligence-process",
+          "statementUri": "https://manufacturer.example.com/statements/NS-2027-00981"
+        }
+      },
+      "performance": {
+        "stateOfHealthPercent": 96.4,
+        "cycleCount": 142
+      }
+    },
+    "evidence": [
+      {
+        "evidenceType": "production-record",
+        "evidenceUri": "https://manufacturer.example.org/records/production/NS-82-2027-00018429",
+        "evidenceHash": "sha256:7cf8d2d1b6a0b88e91492c4a40e916b4546a3e5b319030cb77167cbc3028be9f"
+      },
+      {
+        "evidenceType": "carbon-footprint-verification",
+        "evidenceUri": "https://verifier.example.org/certificates/NS-82-2027-0441",
+        "evidenceHash": "sha256:4a0ca96e9b0b6d8e3b2e75e615ae7e2c586c1bad43ad9b889a14419567f6cb3a"
+      }
+    ],
+    "proof": {
+      "type": "DataIntegrityProof",
+      "cryptosuite": "falcon512-sd-2024",
+      "created": "2027-02-18T09:00:00Z",
+      "verificationMethod": "did:key:urCQJjNUc-k6X0bvWIxp2p3VqhYLhiZ7dAxp1O4sgNX5mEBNFZ3iYopETaw3ZUtHfZbycHmQl_Rjgj1-cUNpQeAwYl2gW9QYtQCQBT1DdocpQxApos-ZLBpqvGcvGHxnKUlrugOYXwe_4LpOkhLIMAsXeiSTVPaXVmii_cruYp98AE0WVFU6hpbnNlCOKBkxFqdW19QZ8qR51qoJqMKGeTIqmJCF50I2CsCm2eRq60JUcN7dk3cazXoMtKU_YOA8vA_2X2qNPHrhpuXtPw4Qbom0mOandM51FO47rakCoGMgXg7l_vcC38KvDkKyIJPsnpbzmiDoJZK9iWYdGCiruOZlx8VMDqpyd7shQYXw5njUi5Z0DOZU8Kk9MFiiG9PwAAMcdad9nfFEGTaD7sjfV4BIcBzWE4H4euWenzpbvnERQN2RtsnM-SZo9zWQdljcRZyBeYkD8MIDrkk1Z05njmgw_IK4jgludKBj7ihrEzlOaq8mxLEOi_P3q62F5mgRm8FnG-GexQZQDbjGqzcPSJGw9kEo3sB7g2A3s97iszIxQoSrna8Rdl3r6mdWX-TIydwqLIRGhrfJhKk8XQnrXyt1SySEEG6YM2ON2oVy1E1Nxv36rYoRc379Fp-OtYcCwWn1nTMayRq07p8wHqJ9OncHi1ytgTQN7myPxHzzqhyvue7BkzDEcUy25bfmhQicmTy3Upw1IgDrJXMKrb68t1aJ1Ypc5nAI1kfscrSbAAOCDwUSgNTbpL2mQhhaRNSnRlXCRNcptbn9d7TkCcO7yDBQdgeDrtlT5K0nDISZJsPNGCk0nNU2sgZwH2mbqfdaEGoNSYPE0eRCRpbJYloZrx7rlx7MVxteToF7iGNsjLqEGNTjiuG_AXxWXmuS1bSbLtEThADQUdjymUzDkarmbH_xY4X13f-KCUejGl8YEmFw60imKKBmpvaklKYnTNYjN5_WR8mYihBDiqbApYumnQCM7vIQDGuOFsxW5vGkeiWKYnPmw94brGf3q9E6SOSlFTGHiw_KdthKAAA3UYv6axebtIxl2KtHDzSqnSV4FrBI8JRSn2MhrP5VYnXh9nA9F3eEUx-Eme6JOZeIZGpde2dXXxg2sSoVFP1eNNkZhBf1lu414-KI41p8rDeuagkSekThSi7sdxzeF49bMiN1zJg3aNgEfQ0Fhm8Wm7TdNVeowG8k",
+      "proofPurpose": "assertionMethod",
+      "proofValue": "u2V0Th1kCmjlPGc8hs7Ja62_Xn7HrHs0-OsGUxhYgc9O8G0RQiNIOi0Z6ZD8Rq5K4yY8gDQEV60B52LRKZVHxoK-2IXBmFM3WqZSWWEultQXgOZmkd6JKCaW6GJvTVUnKbsXpgndpHCghGZJbi8lAX7NRigNir8S5miv2OH3dmH640bpMkx7w9NV5RFmoz2MQHWRJD2IgLCyy-XWeYXQ2bz38l-toDAECM68vQRPzEGWTV_q5H8YJRXbmV5lyZLRIpYdCH497G26-N8EynBR7lqegmWTMhXeHE_Hi9kNdXrAq5cYDfEQ1nQR0vfOKHtDr0RFXZUKzylvsk_8ExqB2x2qLcFKlcTcaDob5He-jBLl4lJtj3GCpZIOCWnfUNikOc6E0aZz7iWmVxKjwbLNvBpoljWdU_NB3rJpg3MGPIRLFpBmWDe6Aa5vKVbjPrj5KRRXOZY_Hg37f5v8eSDf3_cy_-DaYY05yXTRHq6b0FcQ5u4euTSVpqEhOeTDyQJteyk--UreI1AH9qLdRLX9ShayZtsjQxNDhEHykqPDIDKNXJZSc6HsjUL0ZBjX4lrEZqlYpiPEpDQSdToB07Xw_3bMGVYY-jcvc05UZOfTv-Sxwak9qjb-FNZXkf4xOJigbNMnEKbI9AseLdP7umTGgOdlNppcZ5EdhNy9i5rLCEz7-_6jN4BPb9SjfnIlPdWaeJduc0OJCb174jjqbfFy8ioKFMYF6s8-6FNlaE5WxPd-uyFsENAgO1MHC0H8wmLSi_2iiaPsWuYJcOoYRlLH8Rt0XnuxcFoZo4fYReEwInU0RNK0bkPRw7zMmyCOocq-iyFK0jimmJixTDIf48IaqTcIxD6TFmcpoVeOvh592sKOj0F-zsKgAAAAAAAAAAAAAABg0gwMYKhgug1Au0cuyw-QTkxy4HQ6knE0SUDxnjPgbLioMLDRHKzIwd61QfMlDaHQIpFUmsRQjYnBhwYtYILQh3591M3ajcwms-iZjJWCXobuHyz0UsbLL99nZCkfOWCCVixBW2-Q1dV4nZE8xv0tX4TeeluPzqBqdAJlc1ulY8FggFei59otEpmSZMBsYeLu5ny4kGAVzes41jHZsGekkRGZYIKIoUbgEp_BH5fbUVcsDzOiGMBZH5Cvb8EmElcBGb_ZTWCCK8olxsPZlbnWP63H0SosUGSt-cbzwA969AxK5Qi0l7VggotngO_LaK09wHGnbLb-Luwe49NtY_XZue16u_rJUUeVYIGwGMdMv8iIGOXboo4W6L5VZiJ-57I_xBuZ2Hai7tOIfWCB6Fgtp_85AykbaR13jJ3DeDTHxdFqhV5LcOw0U0c1blFgg0DX2_jbLThnzN7--QbRz5m3GgTZJnG2UAQSP9mSnuQ5YICl943zzJQCcnfAvOjfqQtQ5i9mGWufYLhdSs2KTxURlWCDgFq3CuRLl-vPg31aJXl7PL5qk_ikvVmsEh1JC6uQaTakAAwEOAg0DCQQIBQEGDwcMCAaYOgABAgMEBQYHCAkKCwwNDhAREhMUFRYXGBgYGRgaGBsYHBgdGB4YHxggGCEYIhgjGCQYJRgmGCcYKBgpGCoYKxgsGC0YLhgvGDAYMRg0GDUYNhg3GDgYORg6GDsYPA"
+    }
+  },
+  {
+    "id": "https://passport.example.org/passports/RK-EV-2027-00018429",
+    "type": "bp:BatteryPassport",
+    "@context": [
+      {
+        "bp": "https://example.org/vocab/battery-passport#",
+        "xsd": "http://www.w3.org/2001/XMLSchema#",
+        "id": "@id",
+        "type": "@type",
+        "issuer": "bp:issuer",
+        "issuedAt": {
+          "@id": "bp:issuedAt",
+          "@type": "xsd:dateTime"
+        },
+        "battery": "bp:battery",
+        "batteryId": "bp:batteryId",
+        "model": "bp:model",
+        "manufacturer": "bp:manufacturer",
+        "manufacturedAt": {
+          "@id": "bp:manufacturedAt",
+          "@type": "xsd:date"
+        },
+        "manufacturedIn": "bp:manufacturedIn",
+        "batteryCategory": "bp:batteryCategory",
+        "chemistry": "bp:chemistry",
+        "nominalEnergyKWh": {
+          "@id": "bp:nominalEnergyKWh",
+          "@type": "xsd:decimal"
+        },
+        "nominalVoltage": {
+          "@id": "bp:nominalVoltage",
+          "@type": "xsd:decimal"
+        },
+        "massKg": {
+          "@id": "bp:massKg",
+          "@type": "xsd:decimal"
+        },
+        "carbonFootprint": "bp:carbonFootprint",
+        "carbonFootprintKgCO2ePerKWh": {
+          "@id": "bp:carbonFootprintKgCO2ePerKWh",
+          "@type": "xsd:decimal"
+        },
+        "calculationMethod": "bp:calculationMethod",
+        "verification": "bp:verification",
+        "verifiedBy": "bp:verifiedBy",
+        "materials": "bp:materials",
+        "cobaltShare": {
+          "@id": "bp:cobaltShare",
+          "@type": "xsd:decimal"
+        },
+        "nickelShare": {
+          "@id": "bp:nickelShare",
+          "@type": "xsd:decimal"
+        },
+        "lithiumShare": {
+          "@id": "bp:lithiumShare",
+          "@type": "xsd:decimal"
+        },
+        "recycledContent": "bp:recycledContent",
+        "recycledCobaltPercent": {
+          "@id": "bp:recycledCobaltPercent",
+          "@type": "xsd:decimal"
+        },
+        "recycledNickelPercent": {
+          "@id": "bp:recycledNickelPercent",
+          "@type": "xsd:decimal"
+        },
+        "performance": "bp:performance",
+        "stateOfHealthPercent": {
+          "@id": "bp:stateOfHealthPercent",
+          "@type": "xsd:decimal"
+        },
+        "availableEnergyKWh": {
+          "@id": "bp:availableEnergyKWh",
+          "@type": "xsd:decimal"
+        },
+        "cycleCount": {
+          "@id": "bp:cycleCount",
+          "@type": "xsd:integer"
+        },
+        "measurementDate": {
+          "@id": "bp:measurementDate",
+          "@type": "xsd:date"
+        },
+        "measurementMethod": "bp:measurementMethod",
+        "supplyChain": "bp:supplyChain",
+        "criticalRawMaterialOrigin": "bp:criticalRawMaterialOrigin",
+        "dueDiligenceStatement": "bp:dueDiligenceStatement",
+        "repairAndRecycling": "bp:repairAndRecycling",
+        "repairabilityScore": {
+          "@id": "bp:repairabilityScore",
+          "@type": "xsd:decimal"
+        },
+        "disassemblyInstructions": "bp:disassemblyInstructions",
+        "recyclingInstructions": "bp:recyclingInstructions",
+        "evidence": "bp:evidence",
+        "evidenceType": "bp:evidenceType",
+        "evidenceUri": {
+          "@id": "bp:evidenceUri",
+          "@type": "@id"
+        },
+        "evidenceHash": "bp:evidenceHash",
+        "accessTier": "bp:accessTier",
+        "linkability": "bp:linkability",
+        "claimStatus": "bp:claimStatus",
+        "validFrom": {
+          "@id": "bp:validFrom",
+          "@type": "xsd:date"
+        },
+        "lastUpdated": {
+          "@id": "bp:lastUpdated",
+          "@type": "xsd:dateTime"
+        },
+        "selfIgnitesOnPuncture": {
+          "@id": "bp:selfIgnitesOnPuncture",
+          "@type": "xsd:boolean"
+        },
+        "name": "bp:name",
+        "legalIdentifier": "bp:legalIdentifier",
+        "dynamicData": "bp:dynamicData",
+        "sensitiveSupplierAttestation": "bp:sensitiveSupplierAttestation",
+        "statement": "bp:statement",
+        "lithium": "bp:lithium",
+        "nickel": "bp:nickel",
+        "cobalt": "bp:cobalt",
+        "status": "bp:status",
+        "scheme": "bp:scheme",
+        "statementUri": {
+          "@id": "bp:statementUri",
+          "@type": "@id"
+        },
+        "complianceTestReport": "bp:complianceTestReport",
+        "testStandard": "bp:testStandard",
+        "testResult": "bp:testResult",
+        "testedBy": {
+          "@id": "bp:testedBy",
+          "@type": "@id"
+        },
+        "reportDate": {
+          "@id": "bp:reportDate",
+          "@type": "xsd:date"
+        }
+      },
+      "https://w3id.org/security/data-integrity/v2"
+    ],
+    "issuer": {
+      "id": "did:key:uriTuLwWFBP30QGUZhhXsBSBWspERfapNvQ1QsHetEqe_7sOe4Lb4welJA6vg8enZKkuzd1jZS3V9abZyruw4PrRxWLi76yLVHuxtEdidQN0HgNEkBw",
+      "type": "bp:BatteryManufacturer",
+      "name": "Northstar Energy Systems GmbH",
+      "legalIdentifier": "DE-EXAMPLE-123456"
+    },
+    "issuedAt": "2027-02-18T09:00:00Z",
+    "battery": {
+      "id": "https://passport.example.org/batteries/RK-EV-2027-00018429",
+      "type": "bp:ElectricVehicleBattery",
+      "selfIgnitesOnPuncture": true,
+      "batteryId": "RK-EV-2027-00018429",
+      "model": "NS-82-NMC-01",
+      "manufacturer": "Northstar Energy Systems GmbH",
+      "manufacturedAt": "2027-01-22",
+      "manufacturedIn": "DE",
+      "batteryCategory": "electric-vehicle-battery",
+      "chemistry": "lithium-ion-NMC",
+      "nominalEnergyKWh": 82,
+      "nominalVoltage": 400,
+      "massKg": 512.5,
+      "carbonFootprint": {
+        "accessTier": "public",
+        "linkability": "linkable",
+        "claimStatus": "verified",
+        "carbonFootprintKgCO2ePerKWh": 61.8,
+        "calculationMethod": "Product-carbon-footprint-calculation-method-v1.2",
+        "verification": "third-party-verified",
+        "verifiedBy": "https://verifier.example.org/certificates/NS-82-2027-0441",
+        "validFrom": "2027-01-30"
+      },
+      "recycledContent": {
+        "accessTier": "public",
+        "linkability": "linkable",
+        "claimStatus": "verified",
+        "recycledCobaltPercent": 18,
+        "recycledNickelPercent": 12,
+        "evidence": {
+          "evidenceType": "chain-of-custody-certificate",
+          "evidenceUri": "https://evidence.example.org/certificates/COC-2027-8831",
+          "evidenceHash": "sha256:4a0ca96e9b0b6d8e2b8a1f7e4f0c9c6a7cf8d2d1b6a0b88e1423456789abcdef"
+        }
+      },
+      "supplyChain": {
+        "accessTier": "public",
+        "linkability": "linkable",
+        "claimStatus": "partially-verified",
+        "criticalRawMaterialOrigin": {
+          "lithium": "Australia",
+          "nickel": "Indonesia",
+          "cobalt": "Finland"
+        },
+        "dueDiligenceStatement": {
+          "status": "completed",
+          "scheme": "OECD-aligned-due-diligence-process",
+          "statementUri": "https://manufacturer.example.com/statements/NS-2027-00981"
+        }
+      },
+      "performance": {
+        "stateOfHealthPercent": 96.4,
+        "cycleCount": 142
+      }
+    },
+    "evidence": [
+      {
+        "evidenceType": "production-record",
+        "evidenceUri": "https://manufacturer.example.org/records/production/NS-82-2027-00018429",
+        "evidenceHash": "sha256:7cf8d2d1b6a0b88e91492c4a40e916b4546a3e5b319030cb77167cbc3028be9f"
+      },
+      {
+        "evidenceType": "carbon-footprint-verification",
+        "evidenceUri": "https://verifier.example.org/certificates/NS-82-2027-0441",
+        "evidenceHash": "sha256:4a0ca96e9b0b6d8e3b2e75e615ae7e2c586c1bad43ad9b889a14419567f6cb3a"
+      }
+    ],
+    "proof": {
+      "type": "DataIntegrityProof",
+      "cryptosuite": "falcon512-sd-2024",
+      "created": "2027-02-18T09:00:00Z",
+      "verificationMethod": "did:key:urCQJjNUc-k6X0bvWIxp2p3VqhYLhiZ7dAxp1O4sgNX5mEBNFZ3iYopETaw3ZUtHfZbycHmQl_Rjgj1-cUNpQeAwYl2gW9QYtQCQBT1DdocpQxApos-ZLBpqvGcvGHxnKUlrugOYXwe_4LpOkhLIMAsXeiSTVPaXVmii_cruYp98AE0WVFU6hpbnNlCOKBkxFqdW19QZ8qR51qoJqMKGeTIqmJCF50I2CsCm2eRq60JUcN7dk3cazXoMtKU_YOA8vA_2X2qNPHrhpuXtPw4Qbom0mOandM51FO47rakCoGMgXg7l_vcC38KvDkKyIJPsnpbzmiDoJZK9iWYdGCiruOZlx8VMDqpyd7shQYXw5njUi5Z0DOZU8Kk9MFiiG9PwAAMcdad9nfFEGTaD7sjfV4BIcBzWE4H4euWenzpbvnERQN2RtsnM-SZo9zWQdljcRZyBeYkD8MIDrkk1Z05njmgw_IK4jgludKBj7ihrEzlOaq8mxLEOi_P3q62F5mgRm8FnG-GexQZQDbjGqzcPSJGw9kEo3sB7g2A3s97iszIxQoSrna8Rdl3r6mdWX-TIydwqLIRGhrfJhKk8XQnrXyt1SySEEG6YM2ON2oVy1E1Nxv36rYoRc379Fp-OtYcCwWn1nTMayRq07p8wHqJ9OncHi1ytgTQN7myPxHzzqhyvue7BkzDEcUy25bfmhQicmTy3Upw1IgDrJXMKrb68t1aJ1Ypc5nAI1kfscrSbAAOCDwUSgNTbpL2mQhhaRNSnRlXCRNcptbn9d7TkCcO7yDBQdgeDrtlT5K0nDISZJsPNGCk0nNU2sgZwH2mbqfdaEGoNSYPE0eRCRpbJYloZrx7rlx7MVxteToF7iGNsjLqEGNTjiuG_AXxWXmuS1bSbLtEThADQUdjymUzDkarmbH_xY4X13f-KCUejGl8YEmFw60imKKBmpvaklKYnTNYjN5_WR8mYihBDiqbApYumnQCM7vIQDGuOFsxW5vGkeiWKYnPmw94brGf3q9E6SOSlFTGHiw_KdthKAAA3UYv6axebtIxl2KtHDzSqnSV4FrBI8JRSn2MhrP5VYnXh9nA9F3eEUx-Eme6JOZeIZGpde2dXXxg2sSoVFP1eNNkZhBf1lu414-KI41p8rDeuagkSekThSi7sdxzeF49bMiN1zJg3aNgEfQ0Fhm8Wm7TdNVeowG8k",
+      "proofPurpose": "assertionMethod",
+      "proofValue": "u2V0Th1kCmjmi9tiZ8c9cOeRX7cZ0K9DbR1prv56j7nxkfa4ax0pfa56FvzO1RBgSOpAZ5WKinzi03w0JdrKq-bRVMtPwG55z49l9MrXIUycGZmskVsyCk4l5FbniqWp2KpmaRCHmw5mWhZFZqyDtv7FZBb4QfLOoFNVwkGD6bNIt8Li1_S4-hKr4Z0vNOZBPiGHBwjXxGWuVoxdiAkUvdtLFwmecaxFChNkyvfVsTkwfA53a4OV7kYTJzLY2Tg1FFvk2dGU520_bqeHdaDJaJ5uulC9pMxyNkyqcxJRRVX2CAUCwQ6Lv4NhdVE7ndmtmhRlEmnj9HAwrL7WB4VRVA4uKQ1y-dhtdToZNecjaGm9rabK3BP7C898jL9BBDjpA407MFUsjzNEjZAUqYRmXDnNIj10gNacu0wch8g0VF37_XtX9Pu1Qd6DXnxNGrxnWlMmb6Loi2ud3WmqBz86uEJ3sP4eRxWUqDjMdxlDu9mPjVVC2SNWUhjNZDbrTUUZnjjM-c1wMP8UmMiXJ20drrWNDa2il1X4uJslDjCtx9xjU4oe0YRF69BTaSTErVaJASkzicDiZtZmfcxZZaje3xcNMRPNHlG8TJFOTamkgo5NI1dW1CD7ClH-YZz_vVXOo6kr_-JZq-fGdM82VgAwvszFkOVkG-mheEZPRZLFOtIW9gnYQ16IqoXNl-j3G19zsXEpBK62vNDqMdNcWuQpm5UidA13HVbVISQoyhI3G1rR7FWrqnMswMkM6RLPQuda9pIIQzZwAkaJ1_SpJeHRZMxecjDuzeHv58cpOEXv0j4Hv1vtW0mz-jiSeRQ-zKg8uGrc_pjdS59Z8iTBJrcpBqxlmc-_ZRsjluwlTSEmIn_GqPgZ7K3mmwAAAAAAAAAAAABg0gwMYKRgtg1BxUyVc1kkKmXWDSM4HD_wIUCxJYqrrV8UtBc04T9LUfUxQFjgClMS1E2S-YF07Lj--ZItYIFvSrBqhY_8yg6HE-J61CcfDGGHBHjQaRvPRB4k-9CNQWCAcjnCgj5iNF8m_W7G-xTQdR8ZQWv9EWG01tV7C7Nx091ggNWb4IRu-AAG8MEJy1_-3vOz3bbsVQ0_SwPJf0DmWsb5YINSwlQPwJaFxuFuDpImQ3VdqhbYV3Qysaxv08u3o69yaWCD6_a6sbBlvA3A8nkqJWS-YN3xnw2oKdDhB3SGfBz5jTVgghqIs71Htd5j5GbP72PuIwHHGlyRRI7iQXB-N5g5QtCpYIDuVpfOUhZhC7Hri4G72TunR2PR19EjRvxBzUHZpXQoyWCB-cZYksVPEUkNhmV047Kisj-53JGmiaOBTj274uxo-MFggblM0xWSUOteWa2KS98JsEK49Rm1YE92CPR694m0V2LtYIESLOlPIDPWsLq0-mMLBOjuQMeCBF19nWWzSCo_J7IM9WCBRnMChYsRGsKsNm2f1ft0laB2dCQM_0GmOXVQ1ccYRvqkAAgEGAgwDDwQKBQkGBAcHCAWYOgABAgMEBQYHCAkKCwwNDhAREhMUFRYXGBgYGRgaGBsYHBgdGB4YHxggGCEYIhgjGCQYJRgmGCcYKBgpGCoYKxgsGC0YLhgvGDAYMRg0GDUYNhg3GDgYORg6GDsYPA"
+    }
+  }
+]
